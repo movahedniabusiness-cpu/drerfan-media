@@ -12,13 +12,13 @@
     "meta": {
       "_where": "عنوان و توضیح هر صفحه در گوگل و تب مرورگر (title / description)",
       "home.title": "کلینیک حافظه تهران؛ ارزیابی فراموشی و آلزایمر | دکتر عرفان موحدنیا",
-      "home.description": "نگران فراموشی خود یا عزیزتان هستید؟ تست حافظه آنلاین، ارزیابی شناختی در مطب زعفرانیه یا ویزیت در منزل، و آموزش علمی درباره آلزایمر و سلامت مغز.",
+      "home.description": "نگران فراموشی خود یا عزیزتان هستید؟ تست حافظه آنلاین، ارزیابی شناختی در مطب زعفرانیه تهران و آموزش علمی درباره آلزایمر و سلامت مغز.",
       "memory.title": "تست حافظه آنلاین رایگان؛ ۱۲ سؤال غربالگری فراموشی",
       "memory.description": "تست حافظه ۱۲ سؤالی برای غربالگری اولیه فراموشی و نگرانی آلزایمر. در چند دقیقه نتیجه و سطح خطر را ببینید و بدانید قدم بعدی چیست. این تست تشخیص نیست.",
       "treatments.title": "داروی جدید آلزایمر: لکانماب (لکمبی) و دونانماب (کیسونلا)",
       "treatments.description": "درمان‌های جدید آلزایمر به زبان ساده: لکانماب و دونانماب برای چه کسانی است، چقدر اثر دارد، عوارض ARIA چیست و پیش از آن چه ارزیابی‌هایی لازم است.",
       "process.title": "مراحل ارزیابی حافظه و تشخیص آلزایمر؛ از تست تا پیگیری",
-      "process.description": "ارزیابی حافظه قدم‌به‌قدم: شرح حال، تست شناختی، آزمایش‌های علل قابل درمان، تصویربرداری و ارجاع در صورت نیاز. در مطب زعفرانیه یا ویزیت در منزل.",
+      "process.description": "ارزیابی حافظه قدم‌به‌قدم: شرح حال، تست شناختی، آزمایش‌های علل قابل درمان، تصویربرداری و ارجاع در صورت نیاز. در مطب زعفرانیه تهران.",
       "nad.title": "سرم NAD+ در تهران؛ شواهد علمی، کاربرد و ایمنی",
       "nad.description": "NAD+ چیست و سرم یا تزریق آن چه شواهدی دارد؟ توضیح صادقانه درباره فواید احتمالی، محدودیت‌ها، عوارض و افرادی که نباید استفاده کنند.",
       "videos.title": "ویدیوهای آموزشی آلزایمر، فراموشی و سلامت مغز",
@@ -26,13 +26,13 @@
       "articles.title": "مقالات علمی حافظه و آلزایمر به زبان ساده",
       "articles.description": "خلاصه پژوهش‌های تازه درباره آلزایمر، MCI، پیشگیری، ورزش، تغذیه و NAD+ از منابع معتبر مانند PubMed و Nature، همراه با پیام کاربردی برای خانواده.",
       "faq.title": "پرسش‌های رایج درباره فراموشی، آلزایمر و ارزیابی حافظه",
-      "faq.description": "پاسخ کوتاه و علمی به پرسش‌های خانواده‌ها: فراموشی طبیعی یا آلزایمر؟ آلزایمر ارثی است؟ تست حافظه چقدر دقیق است؟ نوبت و ویزیت در منزل چگونه است؟",
+      "faq.description": "پاسخ کوتاه و علمی به پرسش‌های خانواده‌ها: فراموشی طبیعی یا آلزایمر؟ آلزایمر ارثی است؟ تست حافظه چقدر دقیق است؟ نوبت‌گیری چگونه است؟",
       "about.title": "درباره دکتر عرفان موحدنیا؛ پزشک عمومی، سلامت حافظه",
       "about.description": "دکتر عرفان موحدنیا، پزشک عمومی با تمرکز بر غربالگری حافظه، سلامت شناختی و سالمندی سالم. سوابق، رویکرد درمانی و مسیر همکاری با متخصصان.",
       "profile.title": "پنل کاربری من | دکتر عرفان موحدنیا",
       "profile.description": "پنل کاربری مراجعه‌کننده، نتیجه تست‌ها، عکس پنل کاربری و توضیحات تکمیلی.",
-      "contact.title": "نوبت ارزیابی حافظه در زعفرانیه تهران و ویزیت در منزل",
-      "contact.description": "دریافت نوبت مطب زعفرانیه تهران (دوشنبه‌ها ۱۴ تا ۱۷) یا درخواست ویزیت در منزل برای ارزیابی حافظه سالمندان. راه‌های تماس و آدرس."
+      "contact.title": "نوبت ارزیابی حافظه در مطب زعفرانیه تهران",
+      "contact.description": "دریافت نوبت مطب زعفرانیه تهران (دوشنبه‌ها ۱۴ تا ۱۷) برای ارزیابی حافظه و غربالگری آلزایمر. راه‌های تماس و آدرس."
     },
     "ui": {
       "_where": "متن‌های عمومی سایت: نام سایت، منوی بالا، دکمه‌ها، صفحه اصلی، فوتر، بنر کوکی و پنل کاربری",
@@ -332,13 +332,13 @@
     "meta": {
       "_where": "عنوان و توضیح هر صفحه در گوگل و تب مرورگر (title / description)",
       "home.title": "Memory & Alzheimer’s Assessment in Tehran | Dr. Erfan Movahednia",
-      "home.description": "Worried about memory loss? Online memory screening, cognitive assessment at the Zafaraniyeh clinic or a home visit, and clear Alzheimer’s education.",
+      "home.description": "Worried about memory loss? Online memory screening, cognitive assessment at the Zafaraniyeh clinic in Tehran, and clear Alzheimer’s education.",
       "memory.title": "Online Memory Test: 12-Question Screening | Dr. Erfan Movahednia",
       "memory.description": "A 12-question memory screening for forgetfulness and Alzheimer’s concerns. See your result, risk level and next step in minutes. Not a diagnosis.",
       "treatments.title": "New Alzheimer’s Drugs: Leqembi & Kisunla | Dr. Erfan Movahednia",
       "treatments.description": "New Alzheimer’s treatments in plain language: who lecanemab and donanemab are for, how well they work, ARIA side effects and the assessments needed first.",
       "process.title": "Memory Assessment Pathway | Dr. Erfan Movahednia",
-      "process.description": "Memory assessment step by step: history, cognitive testing, checks for treatable causes, imaging and referral if needed, at the clinic or at home.",
+      "process.description": "Memory assessment step by step: history, cognitive testing, checks for treatable causes, imaging and referral if needed, at the Zafaraniyeh clinic.",
       "nad.title": "NAD+, NR & NMN: Human Evidence | Dr. Erfan Movahednia",
       "nad.description": "What is NAD+ and what does the human evidence show? An honest review of possible benefits, limits, side effects and who should avoid NAD+, NR and NMN.",
       "videos.title": "Educational Videos on Memory & Alzheimer’s | Dr. Erfan Movahednia",
@@ -352,7 +352,7 @@
       "profile.title": "My Profile | Dr. Erfan Movahednia",
       "profile.description": "Visitor profile, test results, profile photo and additional notes.",
       "contact.title": "Book a Memory Assessment in Tehran | Dr. Erfan Movahednia",
-      "contact.description": "Book a visit at the Zafaraniyeh clinic in Tehran (Mondays 2–5 pm) or request a home visit for a memory assessment. Phone, WhatsApp and address."
+      "contact.description": "Book a visit at the Zafaraniyeh clinic in Tehran (Mondays 2–5 pm) for a memory assessment. Phone, WhatsApp and address."
     },
     "ui": {
       "_where": "متن‌های عمومی سایت: نام سایت، منوی بالا، دکمه‌ها، صفحه اصلی، فوتر، بنر کوکی و پنل کاربری",
@@ -652,13 +652,13 @@
     "meta": {
       "_where": "عنوان و توضیح هر صفحه در گوگل و تب مرورگر (title / description)",
       "home.title": "تقييم الذاكرة والزهايمر في طهران | الدكتور عرفان موحدنيا",
-      "home.description": "قلق بشأن النسيان؟ اختبار ذاكرة عبر الإنترنت، تقييم إدراكي في عيادة زعفرانية أو زيارة منزلية، ومحتوى علمي مبسط عن الزهايمر وصحة الدماغ.",
+      "home.description": "قلق بشأن النسيان؟ اختبار ذاكرة عبر الإنترنت، تقييم إدراكي في عيادة زعفرانية بطهران، ومحتوى علمي مبسط عن الزهايمر وصحة الدماغ.",
       "memory.title": "اختبار الذاكرة عبر الإنترنت: 12 سؤالاً | الدكتور عرفان موحدنيا",
       "memory.description": "اختبار ذاكرة من 12 سؤالاً للفحص الأولي للنسيان والقلق من الزهايمر. اعرف النتيجة ومستوى الخطر والخطوة التالية خلال دقائق. هذا ليس تشخيصاً.",
       "treatments.title": "أدوية الزهايمر الحديثة: Leqembi وKisunla | الدكتور عرفان موحدنيا",
       "treatments.description": "علاجات الزهايمر الحديثة بلغة مبسطة: لمن يناسب ليكانيماب ودونانيماب، ومدى فعاليتهما، وآثار ARIA الجانبية، والتقييمات اللازمة قبل البدء.",
       "process.title": "مسار تقييم الذاكرة | الدكتور عرفان موحدنيا",
-      "process.description": "تقييم الذاكرة خطوة بخطوة: التاريخ المرضي، الاختبار الإدراكي، فحوص الأسباب القابلة للعلاج، التصوير والإحالة عند الحاجة، في العيادة أو بزيارة منزلية.",
+      "process.description": "تقييم الذاكرة خطوة بخطوة: التاريخ المرضي، الاختبار الإدراكي، فحوص الأسباب القابلة للعلاج، التصوير والإحالة عند الحاجة، في عيادة زعفرانية.",
       "nad.title": "NAD+ وNR وNMN: الأدلة البشرية | الدكتور عرفان موحدنيا",
       "nad.description": "ما هو NAD+ وماذا تقول الأدلة البشرية؟ مراجعة صادقة للفوائد المحتملة والحدود والآثار الجانبية ومن يجب أن يتجنب NAD+ وNR وNMN.",
       "videos.title": "فيديوهات تعليمية عن الذاكرة والزهايمر | الدكتور عرفان موحدنيا",
@@ -672,7 +672,7 @@
       "profile.title": "ملفي الشخصي | الدكتور عرفان موحدنيا",
       "profile.description": "ملف الزائر ونتائج الاختبارات والصورة والملاحظات الإضافية.",
       "contact.title": "حجز تقييم الذاكرة في طهران | الدكتور عرفان موحدنيا",
-      "contact.description": "احجز موعداً في عيادة زعفرانية بطهران (أيام الاثنين 2 إلى 5 مساءً) أو اطلب زيارة منزلية لتقييم الذاكرة. الهاتف وواتساب والعنوان."
+      "contact.description": "احجز موعداً في عيادة زعفرانية بطهران (أيام الاثنين 2 إلى 5 مساءً) لتقييم الذاكرة. الهاتف وواتساب والعنوان."
     },
     "ui": {
       "_where": "متن‌های عمومی سایت: نام سایت، منوی بالا، دکمه‌ها، صفحه اصلی، فوتر، بنر کوکی و پنل کاربری",
